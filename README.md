@@ -30,7 +30,7 @@ If you do not want the app to use your bodyweight or gender, remove the app.
 
 If the app crashes, Garmin may collect a technical error report and make it available to us, so that we can fix the problem. The app does not add your lifts, bodyweight or gender to these reports.
 
-Garmin runs the Connect IQ store. Its own privacy policy covers what it collects there, including downloads and reviews. If you email us, we use your message and address only to reply, and delete them when they are no longer needed.
+Garmin runs the Connect IQ store. Its own privacy policy covers what it collects there, including downloads, payments and reviews. If you email us, we use your message and address only to reply, and delete them when they are no longer needed.
 
 ## Garmin's role
 
